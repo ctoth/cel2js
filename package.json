@@ -62,9 +62,9 @@
     "cel-js": "^0.8.2",
     "lefthook": "^2.1.1",
     "peggy": "^5.0.6",
-    "tsx": "^4.21.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.7.0",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.8"
   },
   "license": "MIT"
 }
